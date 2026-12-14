@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /portal
 Disallow: /thanks
-Sitemap: https://www.rosssaenterprise.com/sitemap.xml
+Sitemap: https://rosssaenterprise.com/sitemap.xml

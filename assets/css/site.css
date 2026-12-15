@@ -229,3 +229,12 @@ p{margin:0}
 }
 
 .field-photo{margin:48px 0 0}.field-photo figcaption{margin-top:12px;font-size:14px;color:#6b6760}
+.form .es{font-weight:500;color:var(--muted);margin-left:4px}
+.checkset{border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:10px 20px}
+.checkset legend{font-size:13px;font-weight:600;color:#33373C;margin-bottom:8px;padding:0}
+.form .checkset label{flex-direction:row;align-items:center;gap:8px;font-size:15px;font-weight:500}
+.form .checkset input{width:20px;height:20px;padding:0;accent-color:var(--accent)}
+.form input[type=file]{padding:10px;background:var(--bg)}
+.label-sm{display:block;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--text-2);margin-bottom:12px}
+.h-careers{font-size:64px}
+@media (max-width:640px){.h-careers{font-size:44px}}
